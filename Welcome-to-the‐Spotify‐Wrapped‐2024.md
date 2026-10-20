@@ -1,6 +1,6 @@
                                  **Welcome to the-Spotify-Wrapped-2024-through-the-Eyes-of-Power-BI****
 
-📊About the [#mavenmusicchallenge]:Create Your Own Spotify Wrapped Using Streaming History!
+📊Create Your Own Spotify Wrapped Using Streaming History!
 
 📲When Spotify Wrap was initially launched it was made available only on the mobile devices. To recreate that original experience, I designed my dashboard with a mobile phone theme for an immersive feel.
 
@@ -24,3 +24,9 @@ Downloaded the dataset provided by Maven Analytics. It has two tables: Data Dict
 
 
 https://app.powerbi.com/view?r=eyJrIjoiZjZjMmU3YmItMDEyNi00NThiLTk0YzUtNWJiMWY3OTQyMzAwIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&embedImagePlaceholder=true&pageName=52603816852504b96f74
+
+
+https://github.com/user-attachments/assets/da3ff20d-f36c-48ad-9323-941f7b61254f
+
+
+
